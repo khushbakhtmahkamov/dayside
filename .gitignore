@@ -7,3 +7,5 @@ plugins/xdebug/proxy/proxy.pid
 client/lib/monaco/min-maps/
 
 plugins/php_client_autocomplete/src/node_modules
+config.bat
+node_modules
